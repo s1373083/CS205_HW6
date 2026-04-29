@@ -1,0 +1,33 @@
+Bad record: b,D Day,Stephen Ambrose,-498,ONSHELF
+Bad record: b,,CharlBook compareTo invoked
+Bad record: j,IEEE Proceedings,IEEE,-21,ONSHELF
+Bad record: j,IEEE Proceedings,,21,ONSHELF
+o invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Journal compareTo invoked
+Books sorted by author/title:
+Book [Title: For Whom the Bell Tolls, Author: Ernest Hemingway, Pages: 155, Status: ONSHELF]
+Book [Title: To Kill a Mockingbird, Author: Harper Lee, Pages: 320, Status: ONSHELF]
+Book [Title: Undaunted Courage, Author: Stephen Ambrose, Pages: 498, Status: ONSHELF]
+
+Books sorted by title: 
+Book [Title: For Whom the Bell Tolls, Author: Ernest Hemingway, Pages: 155, Status: ONSHELF]
+Book [Title: To Kill a Mockingbird, Author: Harper Lee, Pages: 320, Status: ONSHELF]
+Book [Title: Undaunted Courage, Author: Stephen Ambrose, Pages: 498, Status: ONSHELF]
+
+Journals sorted by editor: 
+Journal [Title: ACM Transations on Graphics, Editor: ACM, Volume: 78, Status: ONSHELF]
+Journal [Title: Science, Editor: American Association for the Advancement of Science, Volume: 1, Status: ONSHELF]
+Journal [Title: IEEE Proceedings, Editor: IEEE, Volume: 21, Status: ONSHELF]
+Journal [Title: Proceedings of the National Academy of Sciences, Editor: National Academy of Sciences, Volume: 2, Status: ONSHELF]
+Journal [Title: Foundations and Trends in Microcomputing, Editor: NowPublishers, Volume: 21, Status: ONSHELF]
